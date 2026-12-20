@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /speech/
-title: 음성 AI
+title: 포트폴리오
 description: 신뢰할 수 있는 음성 AI를 연구합니다 — TTS 모델의 프라이버시, 강건한 음성 인식, 그리고 실무에서 구축한 LLM 시스템.
 nav: false
 sitemap: false
