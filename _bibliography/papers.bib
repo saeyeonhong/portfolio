@@ -42,6 +42,65 @@
   speech       = {true}
 }
 
+@misc{mle_coffea,
+  title        = {InstantCoFFEA — 20만 개 네트워크 흐름에서 같은 사용자를 GPU로 14배 빠르게 찾아내기},
+  author       = {Hong, Saeyeon and Kim, Hyewon and Rahman, Md Saidur and Oh, Se Eun},
+  year         = {2026},
+  venue_label  = {석사 학위논문 · arXiv Preprint · CISC-S 2026},
+  oneliner     = {모든 쌍을 비교하던 O(N²) 연산을 GPU 근사 최근접 이웃 검색으로 바꿔, 20만 규모에서 14.56배 빠르면서도 더 정확한 트래픽 상관 분석을 만들었습니다.},
+  tags         = {CUDA, cuVS CAGRA, ANN Search, Vector Search, PyTorch, 대규모 연산 가속},
+  project      = {/mle/instantcoffea/},
+  preview      = {instantcoffea.png},
+  mle          = {true}
+}
+
+@misc{mle_texttosql,
+  title        = {Text-to-SQL — 말로 물어보면 회사 데이터베이스에서 답을 찾아주는 LLM 시스템},
+  author       = {Hong, Saeyeon},
+  year         = {2024},
+  venue_label  = {FPT Software 인턴 · 2024},
+  oneliner     = {RAG로 맥락을 검색하고 JSON 구조화 출력으로 SQL을 안정적으로 실행하는 end-to-end 시스템. 시맨틱 라우팅으로 일반 대화 응답 시간을 90% 줄였습니다.},
+  tags         = {Python, LLM, LangChain, RAG, OpenSearch kNN, BERT Embedding, Semantic Routing, MSSQL, SQLite},
+  project      = {/mle/text_to_sql/},
+  preview      = {txt-to-sql.png},
+  mle          = {true}
+}
+
+@misc{mle_durmi,
+  title        = {DurMI — 생성 모델 7종을 직접 학습하고, 한 번의 추론으로 학습 데이터를 판별하기},
+  author       = {Kim, Bona and Hong, Saeyeon and Cho, YeonSeo and Jo, Minji and Oh, Se Eun},
+  year         = {2026},
+  venue_label  = {ACM AsiaCCS 2027 게재 예정 · 국제특허(PCT) 출원},
+  oneliner     = {Diffusion·Flow Matching 등 TTS 모델 7종을 직접 학습하고, 반복 연산 없이 단일 forward pass로 판별해 기존 방법보다 50~100배 빠른 기법을 만들었습니다.},
+  tags         = {Model Training, PyTorch, Diffusion, Flow Matching, VAE/GAN, Transformer, 추론 효율화},
+  project      = {/mle/durmi/},
+  preview      = {durmi.png},
+  mle          = {true}
+}
+
+@misc{mle_clarity,
+  title        = {사전학습 모델 도메인 파인튜닝 — 보청기 사용자의 음성 이해도 예측하기},
+  author       = {Jeon, Haeseung and Hong, Jiwoo and Hong, Saeyeon and Kang, Hosung and Kim, Bona and Oh, Se Eun and Kim, Noori},
+  year         = {2025},
+  venue_label  = {Clarity Workshop 2025 · 챌린지 상위 5위},
+  oneliner     = {사전학습 모델(Whisper)의 인코더·디코더 전체를 특수 도메인 데이터로 파인튜닝하고 그 위에 회귀 모델을 설계해, 기존 지표보다 오차를 약 18% 줄였습니다.},
+  tags         = {Fine-tuning, Domain Adaptation, Transformer, CNN + Attention, PyTorch},
+  project      = {/mle/clarity/},
+  preview      = {clarity.png},
+  mle          = {true}
+}
+
+@misc{mle_malware,
+  title        = {LLM으로 AI 악성코드 탐지기의 취약점 검증하기},
+  author       = {Hong, Saeyeon and Woo, Hyejin and Kamol, Md Mahmuduzzaman and Oh, Se Eun and Rahman, Md Saidur},
+  year         = {2025},
+  venue_label  = {ACSAC 2025 Poster · 미국 UTEP 방문연구},
+  oneliner     = {SHAP으로 핵심 특징을 찾고 LLM이 실제 실행 파일을 생성하는 2단계 파이프라인으로, 기존 방법보다 높은 공격 성공률(87.2%)을 달성했습니다.},
+  tags         = {LLM, SHAP, Python, ML Security, EMBER},
+  project      = {/mle/llm_malware/},
+  mle          = {true}
+}
+
 @book{einstein1920relativity,
   title     = {Relativity: the Special and General Theory},
   author    = {Einstein, Albert},
