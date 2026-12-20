@@ -1,7 +1,7 @@
 ---
 layout: page
-title: DurMI
-description: Duration-based membership inference attack against TTS models (AsiaCCS 2027)
+title: DurMI — TTS 모델 대상 멤버십 추론 공격
+description: 지속시간 기반 TTS 멤버십 추론 공격 (AsiaCCS 2027)
 importance: 1
 category: speech-ai
 img: assets/img/dumi.png
@@ -58,4 +58,4 @@ for a membership inference attack (MIA) on TTS models.
 
 ---
 
-[← Back]({{ '/speech/' | relative_url }})
+[← 돌아가기]({{ '/speech/' | relative_url }})

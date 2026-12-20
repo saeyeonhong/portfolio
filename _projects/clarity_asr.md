@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Domain-Adapted ASR for Intelligibility Prediction
-description: Domain-adapted ASR for speech intelligibility prediction (Clarity Workshop 2025)
+title: 음성 명료도 예측을 위한 도메인 적응 음성 인식
+description: 도메인 적응 ASR 기반 음성 명료도 예측 (Clarity Workshop 2025)
 importance: 2
 category: speech-ai
 img: assets/img/clarity.png
@@ -40,4 +40,4 @@ deep-neural-network ASR system as the backbone of the predictor.
 
 ---
 
-[← Back]({{ '/speech/' | relative_url }})
+[← 돌아가기]({{ '/speech/' | relative_url }})

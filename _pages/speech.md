@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /speech/
-title: Speech AI
-description: Publications in speech AI (TTS, ASR, speech privacy), in reversed chronological order.
+title: 음성 AI
+description: 신뢰할 수 있는 음성 AI를 연구합니다 — TTS 모델의 프라이버시, 강건한 음성 인식, 그리고 실무에서 구축한 LLM 시스템.
 nav: false
 sitemap: false
 ---
@@ -16,13 +16,8 @@ sitemap: false
 
 </div>
 
-## Projects
-
-<div class="projects">
-  {% assign page_projects = site.projects | where: "category", "speech-page-projects" | sort: "importance" %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in page_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-</div>
+<style>
+  .publications .pub-oneliner { margin: 0.15rem 0 0.35rem; color: var(--global-text-color); font-size: 0.95rem; }
+  .publications .pub-tags { margin: 0.4rem 0 0.2rem; display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+  .publications .pub-tag { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--global-text-color-light); }
+</style>

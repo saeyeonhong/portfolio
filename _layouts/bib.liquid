@@ -71,6 +71,9 @@
         {{ entry.title }}
       {%- endif -%}
     </div>
+    {% if entry.oneliner %}
+      <div class="pub-oneliner">{{ entry.oneliner }}</div>
+    {% endif %}
     <!-- Author -->
     <div class="author">
       {% assign author_array_size = entry.author_array | size %}
@@ -210,9 +213,15 @@
     </div>
 
     <!-- Links/Buttons -->
+    {% if entry.tags %}
+      <div class="pub-tags">
+        {% assign tag_list = entry.tags | split: ',' %}
+        {% for t in tag_list %}<span class="pub-tag">{{ t | strip }}</span>{% endfor %}
+      </div>
+    {% endif %}
     <div class="links">
       {% if entry.project %}
-        <a href="{{ entry.project | relative_url }}" class="btn btn-sm z-depth-0" role="button">Details</a>
+        <a href="{{ entry.project | relative_url }}" class="btn btn-sm z-depth-0" role="button">자세히</a>
       {% endif %}
       {% if entry.award %}
         <a class="award btn btn-sm z-depth-0" role="button">

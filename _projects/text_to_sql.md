@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Conversational Text-to-SQL with RAG
-description: LLM-based natural-language querying over enterprise databases (FPT Software, ML Engineer Intern)
+title: RAG 기반 대화형 Text-to-SQL 시스템
+description: LLM으로 기업 데이터베이스를 자연어로 조회하는 시스템 (FPT Software 인턴)
 importance: 1
 category: speech-page-projects
 img: assets/img/txt-to-sql.png
@@ -63,4 +63,4 @@ LLM · LangChain · OpenSearch (kNN) · BERT embeddings · MSSQL · SQLite · Py
 
 ---
 
-[← Back]({{ '/speech/' | relative_url }})
+[← 돌아가기]({{ '/speech/' | relative_url }})
