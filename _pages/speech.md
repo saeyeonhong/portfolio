@@ -10,14 +10,27 @@ sitemap: false
 <!-- Hidden page for speech-AI applications: not in the nav menu or sitemap; share the link directly. -->
 <!-- Shows only bib entries in _bibliography/papers.bib that have `speech = {true}`. -->
 
-<div class="publications">
+<div class="speech-list">
 
-{% bibliography --query @*[speech=true]* %}
+{% bibliography --group_by none --query @*[speech=true]* --template speech_bib %}
 
 </div>
 
 <style>
-  .publications .pub-oneliner { margin: 0.15rem 0 0.35rem; color: var(--global-text-color); font-size: 0.95rem; }
-  .publications .pub-tags { margin: 0.4rem 0 0.2rem; display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
-  .publications .pub-tag { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--global-text-color-light); }
+  .speech-list ol.bibliography { list-style: none; padding: 0; margin: 0; }
+  .speech-list ol.bibliography > li { padding: 1.6rem 0; border-bottom: 1px solid var(--global-divider-color); }
+  .speech-item { display: flex; gap: 1.6rem; align-items: flex-start; }
+  .speech-thumb { flex: 0 0 38%; max-width: 38%; }
+  .speech-thumb img { width: 100%; border-radius: 6px; border: 1px solid var(--global-divider-color); background: #fff; }
+  .speech-body { flex: 1; min-width: 0; }
+  .speech-venue { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.02em; color: var(--global-theme-color); margin-bottom: 0.35rem; }
+  .speech-title { display: block; font-size: 1.3rem; font-weight: 700; line-height: 1.4; color: var(--global-text-color) !important; }
+  .speech-title:hover { color: var(--global-theme-color) !important; text-decoration: none; }
+  .speech-oneliner { font-size: 1.02rem; line-height: 1.6; margin: 0.5rem 0 0.8rem; color: var(--global-text-color); }
+  .speech-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .speech-tags span { font-size: 0.8rem; padding: 0.15rem 0.65rem; border-radius: 999px; background: var(--global-code-bg-color, rgba(0,0,0,0.05)); color: var(--global-text-color-light); }
+  @media (max-width: 640px) {
+    .speech-item { flex-direction: column; }
+    .speech-thumb { flex-basis: auto; max-width: 100%; }
+  }
 </style>

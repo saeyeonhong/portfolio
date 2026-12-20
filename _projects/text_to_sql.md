@@ -1,65 +1,56 @@
 ---
 layout: page
 title: RAG 기반 대화형 Text-to-SQL 시스템
-description: LLM으로 기업 데이터베이스를 자연어로 조회하는 시스템 (FPT Software 인턴)
+description: FPT Software 머신러닝 엔지니어 인턴 프로젝트 · 2024.06 – 2024.08 · 하노이
 importance: 1
 category: speech-page-projects
 img: assets/img/txt-to-sql.png
 permalink: /projects/text_to_sql/
 ---
 
-**FPT Software** · Machine Learning Engineer Intern · Hanoi, Vietnam · Jun 2024 – Aug 2024
+**소속** FPT Software (Machine Learning Engineer Intern, Hanoi, Vietnam)<br>
+**기간** 2024년 6월 – 2024년 8월
 
 {% include figure.liquid path="assets/img/txt-to-sql.png" class="img-fluid rounded z-depth-1" %}
 
-## Overview
+### TL;DR
 
-A conversational Text-to-SQL system that lets users query enterprise databases in natural language.
-The system retrieves relevant context with a RAG pipeline, generates SQL with an LLM, executes it automatically,
-and keeps track of multi-turn conversations.
+기업 데이터베이스를 자연어로 질문하면, LLM이 관련 정보를 검색(RAG)해 SQL을 생성하고 자동으로 실행해 답하는 대화형 시스템입니다.
 
-## Architecture
+### 구조
 
 ```text
-User question
+사용자 질문
    │
    ▼
-Semantic router ──(general conversation)──► LLM direct answer   (fast path)
+시맨틱 라우터 ──(일반 대화)──► LLM 직접 응답 (빠른 경로)
    │
-   │ (database question)
+   │ (데이터 질문)
    ▼
-RAG retrieval: BERT embeddings + kNN search on OpenSearch
+RAG 검색: BERT 임베딩 + OpenSearch kNN
    │
    ▼
-LLM SQL generation  ──►  SQL execution (MSSQL / SQLite)  ──►  Answer
+LLM SQL 생성 (JSON 출력) ──► SQL 실행 (MSSQL / SQLite) ──► 답변
    ▲
-   └── Conversation memory (LangChain, token-length control; history stored in SQLite)
+   └── 대화 메모리 (LangChain, 토큰 길이 제어, SQLite에 기록 저장)
 ```
 
-## Engineering
+### 구현
 
-**RAG pipeline.** Built retrieval with BERT-based embeddings and kNN search on OpenSearch to supply the LLM
-with relevant context for SQL generation.
-<!-- TODO: 무엇을 인덱싱했는지 적어주세요 (예: 테이블 스키마/컬럼 설명, 예시 질문-SQL 쌍) -->
+- **RAG 파이프라인**: BERT 기반 임베딩과 OpenSearch kNN 검색으로 SQL 생성에 필요한 맥락을 LLM에 제공
+  <!-- TODO: 무엇을 인덱싱했는지 적어주세요 (예: 테이블 스키마/컬럼 설명, 예시 질문-SQL 쌍) -->
+- **시맨틱 라우팅**: 일반 대화 질문을 판별해 전체 Text-to-SQL 파이프라인을 거치지 않도록 분기, 해당 질문의 **응답 시간 90% 단축**
+- **멀티턴 대화**: LangChain 메모리로 대화 맥락을 관리하고, 토큰 길이를 제어해 컨텍스트 한도 내로 유지. 대화 기록은 SQLite에 저장
+- **구조화 출력과 실행**: 프롬프트로 LLM 출력을 JSON 형식으로 제한해, 생성된 SQL을 파싱·자동 실행하고 오류를 처리
 
-**Semantic routing.** Added a decision layer that detects general conversation queries and routes them away
-from the full Text-to-SQL pipeline, cutting response time for those queries by **90%**.
+### 결과
 
-**Multi-turn dialogue.** Managed conversation context with LangChain memory, with token-length control to keep
-prompts within the model's context budget; conversation histories are persisted in SQLite.
+- 일반 대화 질문 응답 시간 **90% 단축**
+- 자연어 질의부터 SQL 자동 실행까지 end-to-end 동작
 
-**Structured output & execution.** Engineered prompts to constrain the LLM's output to a JSON format, so generated SQL
-could be parsed, executed automatically against enterprise databases (MSSQL, SQLite), and handled on errors.
+### 기술 스택
 
-## Results
-
-- 90% lower response time for general conversation queries via semantic routing
-- End-to-end natural-language querying and automated SQL execution over enterprise databases
-<!-- TODO: 정확도(execution accuracy 등)나 사용자 피드백이 있으면 추가 -->
-
-## Tech stack
-
-LLM · LangChain · OpenSearch (kNN) · BERT embeddings · MSSQL · SQLite · Python
+LLM · LangChain · RAG · OpenSearch (kNN) · BERT · MSSQL · SQLite · Python
 
 ---
 

@@ -1,0 +1,21 @@
+---
+---
+{%- assign link = entry.project | relative_url -%}
+<div class="speech-item">
+  {% if entry.preview %}
+    <a class="speech-thumb" href="{{ link }}">
+      <img src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}" alt="{{ entry.title }}" loading="lazy">
+    </a>
+  {% endif %}
+  <div class="speech-body">
+    {% if entry.venue_label %}<div class="speech-venue">{{ entry.venue_label }}</div>{% endif %}
+    <a class="speech-title" href="{{ link }}">{{ entry.title }}</a>
+    {% if entry.oneliner %}<p class="speech-oneliner">{{ entry.oneliner }}</p>{% endif %}
+    {% if entry.tags %}
+      <div class="speech-tags">
+        {% assign tag_list = entry.tags | split: ',' %}
+        {% for t in tag_list %}<span>{{ t | strip }}</span>{% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</div>
