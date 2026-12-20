@@ -1,5 +1,6 @@
 ---
 layout: about
+published: false # single-page portfolio: root redirects to /speech/
 title: about
 permalink: /
 subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.

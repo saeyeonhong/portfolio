@@ -4,14 +4,15 @@ title: DurMI
 description: Duration-based membership inference attack against TTS models (AsiaCCS 2027)
 importance: 1
 category: speech-ai
+img: assets/img/dumi.png
+permalink: /projects/durmi/
 ---
 
 **DurMI: An Efficient Duration-Based Membership Inference Attack against Text-to-Speech Models**
 Bona Kim, **Saeyeon Hong**, YeonSeo Cho, Minji Jo, Se Eun Oh — _AsiaCCS 2027 (to appear)_
 Related patent: PCT/KR2025/018193 (pending)
 
-<!-- TODO: 대표 그림(파이프라인 다이어그램)을 assets/img/에 넣고 아래 주석 해제 -->
-<!-- {% include figure.liquid path="assets/img/durmi_overview.png" class="img-fluid rounded z-depth-1" %} -->
+{% include figure.liquid path="assets/img/dumi.png" class="img-fluid rounded z-depth-1" %}
 
 ## Overview
 
@@ -54,3 +55,7 @@ for a membership inference attack (MIA) on TTS models.
 <!-- TODO: 공개되면 링크 추가 -->
 
 - Paper: coming soon (AsiaCCS 2027)
+
+---
+
+[← Back]({{ '/speech/' | relative_url }})

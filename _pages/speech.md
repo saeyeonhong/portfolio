@@ -15,3 +15,14 @@ sitemap: false
 {% bibliography --query @*[speech=true]* %}
 
 </div>
+
+## Projects
+
+<div class="projects">
+  {% assign page_projects = site.projects | where: "category", "speech-page-projects" | sort: "importance" %}
+  <div class="row row-cols-1 row-cols-md-3">
+    {% for project in page_projects %}
+      {% include projects.liquid %}
+    {% endfor %}
+  </div>
+</div>
