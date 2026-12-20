@@ -11,7 +11,7 @@ sitemap: false
 <!-- Shows only bib entries in _bibliography/papers.bib that have `speech = {true}`. -->
 
 <div class="speech-stack">
-  <div class="speech-stack-row"><span class="speech-stack-label">음성 AI</span><div class="speech-tags"><span>TTS 모델 학습</span><span>Grad-TTS</span><span>VoiceFlow</span><span>VITS2</span><span>E2-TTS</span><span>F5-TTS</span><span>ASR</span><span>Whisper</span></div></div>
+  <div class="speech-stack-row"><span class="speech-stack-label">음성 AI</span><div class="speech-tags"><span>TTS 모델 학습</span><span>Grad-TTS</span><span>VoiceFlow</span><span>VITS2</span><span>FastSpeech2</span><span>WaveGrad2</span><span>E2-TTS</span><span>F5-TTS</span><span>ASR</span><span>Whisper</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">딥러닝</span><div class="speech-tags"><span>PyTorch</span><span>CUDA</span><span>Model Training</span><span>Fine-tuning</span><span>Transformer</span><span>Diffusion</span><span>Flow Matching</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">LLM</span><div class="speech-tags"><span>LangChain</span><span>RAG</span><span>OpenSearch</span><span>BERT Embedding</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">언어·도구</span><div class="speech-tags"><span>Python</span><span>C/C++</span><span>Bash</span><span>Git</span><span>Docker</span><span>Linux</span><span>MSSQL</span><span>SQLite</span></div></div>
@@ -35,7 +35,7 @@ sitemap: false
   .speech-title:hover { color: var(--global-theme-color) !important; text-decoration: none; }
   .speech-oneliner { font-size: 1.02rem; line-height: 1.6; margin: 0.5rem 0 0.8rem; color: var(--global-text-color); }
   .speech-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-  .speech-tags span { font-size: 0.8rem; padding: 0.15rem 0.65rem; border-radius: 999px; background: var(--global-code-bg-color, rgba(0,0,0,0.05)); color: var(--global-text-color-light); }
+  .speech-tags span { font-size: 0.88rem; font-weight: 500; padding: 0.22rem 0.75rem; border-radius: 999px; border: 1px solid var(--global-divider-color); background: var(--global-bg-color); color: var(--global-text-color); }
   @media (max-width: 640px) {
     .speech-item { flex-direction: column; }
     .speech-thumb { flex-basis: auto; max-width: 100%; }
