@@ -8,7 +8,7 @@ img: assets/img/dumi.png
 permalink: /projects/durmi/
 ---
 
-**저자** Bona Kim, <u><b>Saeyeon Hong</b></u> (제2저자), YeonSeo Cho, Minji Jo, Se Eun Oh<br>
+**저자** Bona Kim, <u><b>Saeyeon Hong</b></u>, YeonSeo Cho, Minji Jo, Se Eun Oh<br>
 **소속** AISEC Lab, 이화여자대학교<br>
 **특허** PCT/KR2025/018193 (출원 중)
 
@@ -26,6 +26,7 @@ Membership Inference Attack(MIA)은 특정 데이터가 모델 학습에 사용�
 
 ### 접근
 
+- Diffusion(Grad-TTS), Flow Matching(VoiceFlow), VAE/GAN(VITS2), E2-TTS, F5-TTS 등 **TTS 모델을 직접 학습**해 공격 대상 모델로 사용
 - Non-autoregressive TTS 모델의 **Duration Predictor**에서 발생하는 duration loss를 새로운 공격 신호로 활용
 - 명시적인 Duration Predictor가 없는 모델에도 적용할 수 있도록 공격 범위 확장
 
@@ -36,16 +37,12 @@ Membership Inference Attack(MIA)은 특정 데이터가 모델 학습에 사용�
 - 최신 **E2-TTS, F5-TTS**까지 공격 확장
 - 연구 성과를 PCT 국제특허로 출원
 
-### 기여
-
-Duration loss를 새로운 멤버십 신호로 활용하는 아이디어를 제안했고,
-Diffusion·Flow Matching·VAE/GAN 기반 TTS 모델 학습과 공격 실험을 주도했습니다.
-
 ### 기술 스택
 
 | 구분 | 내용 |
 |---|---|
 | 프레임워크 | PyTorch |
+| 모델 학습 | Grad-TTS, VoiceFlow, VITS2, E2-TTS, F5-TTS를 단일·다화자 데이터셋으로 직접 학습 |
 | 공격 대상 TTS 모델 | Grad-TTS (Diffusion), VoiceFlow (Flow Matching), VITS2 (VAE/GAN), E2-TTS, F5-TTS |
 | 데이터셋 | LJSpeech (단일 화자), LibriTTS, VCTK (다화자) |
 | 기법 | Membership Inference Attack, Duration Predictor / Alignment 분석 |

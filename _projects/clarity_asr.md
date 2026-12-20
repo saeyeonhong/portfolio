@@ -8,7 +8,7 @@ img: assets/img/clarity.png
 permalink: /projects/clarity_asr/
 ---
 
-**저자** H. Jeon, J. Hong, <u><b>Saeyeon Hong</b></u> (제3저자), H. Kang, B. Kim, S. E. Oh, N. Kim<br>
+**저자** H. Jeon, J. Hong, <u><b>Saeyeon Hong</b></u>, H. Kang, B. Kim, S. E. Oh, N. Kim<br>
 **소속** 이화여자대학교 × Purdue University
 
 {% include figure.liquid path="assets/img/clarity.png" class="img-fluid rounded z-depth-1" %}
@@ -40,16 +40,12 @@ permalink: /projects/clarity_asr/
 - **CPC3 챌린지 상위 5위** 달성
 - Transformer가 청력 손실 주파수의 전역적 분포를 포착하는 데 더 효과적임을 확인
 
-### 기여
-
-CPC3 데이터셋 구조·특성 분석과 실험 환경 구축을 담당했습니다.
-청각장애인의 단어별 응답 정보까지 활용하는 추가 침습적(intrusive) 평가 시나리오를 설계·테스트했습니다.
-
 ### 기술 스택
 
 | 구분 | 내용 |
 |---|---|
 | 프레임워크 | PyTorch |
+| 파인튜닝 | Whisper를 보청기 출력 음성에 맞춰 Fine-tuning (좌·우 채널별) |
 | 음성 인식 모델 | Whisper (보청기 음성에 맞춰 파인튜닝, 좌·우 채널별 학습) |
 | 예측 모델 | CNN + Self-Attention, Transformer |
 | 평가·비교 | PCC, RMSE, HASPI v2 (기존 지표) |
