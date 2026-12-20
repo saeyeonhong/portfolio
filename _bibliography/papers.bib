@@ -4,51 +4,39 @@
 @string{aps = {American Physical Society,}}
 
 @inproceedings{kim2027durmi,
-  title        = {DurMI: Duration Loss 기반 TTS 학습 데이터 추론 공격},
+  title        = {DurMI — 음성 합성(TTS) AI가 어떤 목소리 데이터로 학습됐는지 알아내기},
   author       = {Kim, Bona and Hong, Saeyeon and Cho, YeonSeo and Jo, Minji and Oh, Se Eun},
   booktitle    = {ACM AsiaCCS 2027},
   year         = {2026},
-  venue_label  = {ACM AsiaCCS 2027 · 게재 예정},
-  oneliner     = {TTS 모델이 특정 음성을 학습했는지, 음소 길이(duration) 예측 오차로 알아내는 프라이버시 공격},
-  tags         = {TTS, Privacy, Diffusion, Flow Matching},
+  venue_label  = {ACM AsiaCCS 2027 게재 예정 · 국제특허(PCT) 출원},
+  oneliner     = {AI가 학습한 개인 음성 데이터가 새어 나갈 수 있음을 보인 연구. 단어를 얼마나 길게 발음할지 예측하는 과정에 학습 데이터의 흔적이 남는다는 점을 이용했습니다.},
+  tags         = {PyTorch, Grad-TTS (Diffusion), VoiceFlow (Flow Matching), VITS2 (VAE/GAN), E2-TTS, F5-TTS, Membership Inference, LJSpeech · LibriTTS · VCTK},
   project      = {/projects/durmi/},
   preview      = {durmi.png},
   speech       = {true}
 }
 
-@misc{oh2025durmipatent,
-  title        = {지속시간 손실을 이용한 멤버십 추론 전자 장치 및 그 동작 방법},
-  author       = {Oh, Se Eun and Kim, Bona and Jo, Minji and Hong, Saeyeon},
-  howpublished = {PCT/KR2025/018193},
-  year         = {2025},
-  venue_label  = {국제특허(PCT) 출원 · 2025},
-  oneliner     = {DurMI의 duration loss 기반 멤버십 추론 기법에 대한 국제특허 출원},
-  tags         = {TTS, Privacy},
-  project      = {/projects/durmi/},
-  speech       = {true}
-}
-
 @inproceedings{jeon2025clarity,
-  title        = {Clarity Prediction Challenge 3: 보청기 사용자 음성 이해도 예측},
+  title        = {Clarity Challenge 3 — 보청기 사용자가 말을 얼마나 알아듣는지 AI로 예측하기},
   author       = {Jeon, H. and Hong, J. and Hong, Saeyeon and Kang, H. and Kim, B. and Oh, S. E. and Kim, N.},
   booktitle    = {Clarity Workshop 2025},
   year         = {2025},
   venue_label  = {Clarity Workshop 2025 · 챌린지 상위 5위},
-  oneliner     = {파인튜닝한 Whisper로 보청기 출력 음성만 보고 청각장애인의 음성 이해도를 예측},
-  tags         = {Whisper, ASR, Transformer, Speech Intelligibility},
+  oneliner     = {보청기에서 나오는 소리만 듣고 청각장애인이 그 말을 얼마나 알아들을지 점수로 예측하는 모델. 국제 챌린지에서 상위 5위를 기록했습니다.},
+  tags         = {PyTorch, Whisper Fine-tuning, ASR, Transformer, CNN + Self-Attention, HASPI, Interspeech Workshop},
   project      = {/projects/clarity_asr/},
   preview      = {clarity.png},
   speech       = {true}
 }
 
 @misc{hong2024texttosql,
-  title        = {RAG 기반 대화형 Text-to-SQL 시스템},
+  title        = {Text-to-SQL — 말로 물어보면 회사 데이터베이스에서 답을 찾아주는 AI 챗봇},
   author       = {Hong, Saeyeon},
   howpublished = {FPT Software},
   year         = {2024},
   venue_label  = {FPT Software 인턴 프로젝트 · 2024},
-  oneliner     = {기업 데이터베이스를 자연어로 질문하면 SQL을 생성·실행해 답하는 LLM 시스템},
-  tags         = {LLM, RAG, LangChain, OpenSearch},
+  oneliner     = {"지난달 매출 알려줘"처럼 평소 말로 질문하면, AI가 SQL을 직접 만들어 실행하고 답해주는 사내용 대화 시스템입니다.},
+  tags         = {Python, LLM, LangChain, RAG, OpenSearch (kNN), BERT Embedding, Semantic Routing, MSSQL, SQLite},
   project      = {/projects/text_to_sql/},
   preview      = {txt-to-sql.png},
   speech       = {true}

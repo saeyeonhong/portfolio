@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Clarity Prediction Challenge 3: 보청기 사용자 음성 이해도 예측"
+title: "Clarity Challenge 3 — 보청기 사용자가 말을 얼마나 알아듣는지 AI로 예측하기"
 description: Clarity Workshop 2025 (Interspeech 위성 워크숍) · 챌린지 상위 5위
 importance: 2
 category: speech-ai
@@ -47,7 +47,13 @@ CPC3 데이터셋 구조·특성 분석과 실험 환경 구축을 담당했습�
 
 ### 기술 스택
 
-Whisper · PyTorch · Transformer · CNN + Self-Attention · ASR Fine-tuning
+| 구분 | 내용 |
+|---|---|
+| 프레임워크 | PyTorch |
+| 음성 인식 모델 | Whisper (보청기 음성에 맞춰 파인튜닝, 좌·우 채널별 학습) |
+| 예측 모델 | CNN + Self-Attention, Transformer |
+| 평가·비교 | PCC, RMSE, HASPI v2 (기존 지표) |
+| 데이터 | CPC3 (Clarity Prediction Challenge 3) |
 
 ---
 

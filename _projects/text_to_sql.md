@@ -1,6 +1,6 @@
 ---
 layout: page
-title: RAG 기반 대화형 Text-to-SQL 시스템
+title: "Text-to-SQL — 말로 물어보면 회사 데이터베이스에서 답을 찾아주는 AI 챗봇"
 description: FPT Software 머신러닝 엔지니어 인턴 프로젝트 · 2024.06 – 2024.08 · 하노이
 importance: 1
 category: speech-page-projects
@@ -50,7 +50,14 @@ LLM SQL 생성 (JSON 출력) ──► SQL 실행 (MSSQL / SQLite) ──► 답
 
 ### 기술 스택
 
-LLM · LangChain · RAG · OpenSearch (kNN) · BERT · MSSQL · SQLite · Python
+| 구분 | 내용 |
+|---|---|
+| 언어 | Python |
+| LLM 프레임워크 | LangChain (대화 메모리, 토큰 길이 제어) |
+| 검색 (RAG) | OpenSearch kNN 검색, BERT 기반 임베딩 |
+| 라우팅 | Semantic Routing (일반 대화 / 데이터 질문 분기) |
+| 데이터베이스 | MSSQL, SQLite |
+| 출력 제어 | JSON 구조화 출력 프롬프트, SQL 오류 처리 |
 
 ---
 

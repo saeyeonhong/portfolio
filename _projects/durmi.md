@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "DurMI: Duration Loss 기반 TTS 학습 데이터 추론 공격"
-description: ACM AsiaCCS 2027 (게재 예정) · PCT 국제특허 출원
+title: "DurMI — 음성 합성(TTS) AI가 어떤 목소리 데이터로 학습됐는지 알아내기"
+description: ACM AsiaCCS 2027 게재 예정 · 국제특허(PCT) 출원
 importance: 1
 category: speech-ai
 img: assets/img/dumi.png
@@ -43,7 +43,12 @@ Diffusion·Flow Matching·VAE/GAN 기반 TTS 모델 학습과 공격 실험을 �
 
 ### 기술 스택
 
-GradTTS · VoiceFlow · VITS2 · E2-TTS · F5-TTS · LJSpeech · LibriTTS · VCTK
+| 구분 | 내용 |
+|---|---|
+| 프레임워크 | PyTorch |
+| 공격 대상 TTS 모델 | Grad-TTS (Diffusion), VoiceFlow (Flow Matching), VITS2 (VAE/GAN), E2-TTS, F5-TTS |
+| 데이터셋 | LJSpeech (단일 화자), LibriTTS, VCTK (다화자) |
+| 기법 | Membership Inference Attack, Duration Predictor / Alignment 분석 |
 
 ---
 
