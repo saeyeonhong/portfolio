@@ -31,7 +31,7 @@ permalink: /mle/instantcoffea/
   </aside>
 </div>
 
-<div class="pj-figure"><img src="{{ '/assets/img/instantcoffea_system_overview.png' | relative_url }}" alt="InstantCoFFEA system overview"></div>
+<div class="pj-figure"><img src="{{ '/assets/img/instantcoffea.png' | relative_url }}" alt="InstantCoFFEA"></div>
 
 <div class="pj-body" markdown="1">
 
@@ -42,6 +42,9 @@ Tor는 사용자의 접속 경로를 여러 번 감춰 주는 익명 네트워�
 DeepCoFFEA는 입구와 출구의 모든 흐름 쌍을 하나하나 비교합니다. 흐름 수가 N개면 비교 횟수가 N²으로 늘어나, 실제 네트워크 규모에서는 계산이 감당되지 않습니다. 또 기존 연구는 공격자가 실제로 몇 개의 흐름을 관측할 수 있는지, 그중 진짜 짝은 얼마나 되는지(기저율)를 추정하지 않아, 실험 조건이 현실과 동떨어져 있었습니다.
 
 ## 모든 쌍 대신, 가까운 후보만
+
+<div class="pj-figure" style="margin: 0.5rem 0 1.6rem;"><img src="{{ '/assets/img/instantcoffea_system_overview.png' | relative_url }}" alt="InstantCoFFEA system overview"></div>
+
 
 비교 방식 자체를 바꿨습니다. 흐름을 임베딩한 뒤 GPU 기반 그래프 근사 최근접 이웃 검색인 cuVS CAGRA로 가까운 후보만 빠르게 찾고, 그 후보들 안에서 최종 판정을 내리도록 판정(voting) 방식을 다시 설계했습니다. 이렇게 해서 N = 20만 규모에서 기존 대비 14.56배 빨라졌고, PR curve 기준 정확도도 DeepCoFFEA를 앞섰습니다.
 
