@@ -14,7 +14,7 @@ portfolio: mle
 
 <div class="speech-stack">
   <div class="speech-stack-row"><span class="speech-stack-label">학습·튜닝</span><div class="speech-tags"><span>Pretrained Model Fine-tuning</span><span>Domain Adaptation</span><span>생성 모델 7종 학습</span><span>Diffusion</span><span>Flow Matching</span><span>VAE/GAN</span><span>Transformer</span></div></div>
-  <div class="speech-stack-row"><span class="speech-stack-label">벡터 검색</span><div class="speech-tags"><span>FAISS</span><span>cuVS CAGRA</span><span>HNSW</span><span>LSH</span><span>kNN</span><span>OpenSearch kNN</span><span>CUDA GPU 가속</span></div></div>
+  <div class="speech-stack-row"><span class="speech-stack-label">벡터 검색</span><div class="speech-tags"><span>FAISS</span><span>cuVS CAGRA (GPU ANN)</span><span>HNSW</span><span>LSH</span><span>kNN</span><span>OpenSearch kNN</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">LLM 시스템</span><div class="speech-tags"><span>LangChain</span><span>RAG</span><span>BERT Embedding</span><span>Semantic Routing</span><span>Structured Output</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">언어·도구</span><div class="speech-tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>C/C++</span><span>SQL</span><span>Docker</span><span>AWS</span><span>Linux GPU 서버</span><span>Git</span></div></div>
 </div>

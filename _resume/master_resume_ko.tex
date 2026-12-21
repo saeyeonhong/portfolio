@@ -116,9 +116,9 @@
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
   \skillRow{LLM \& Agents}{RAG, tool use, MCP, 구조화 출력(JSON), 시맨틱 라우팅, 멀티턴 메모리, 프롬프트 설계, LangChain}
   \skillRow{개발 도구}{Claude Code (CLAUDE.md 프로젝트 가이드 작성·공유), MCP로 연결한 Obsidian 실험 노트}
-  \skillRow{모델 학습}{사전학습 모델 파인튜닝 (Whisper 인코더·디코더, 도메인 적응) \;|\; 생성 TTS 모델 7종 학습 (Diffusion, Flow Matching, VAE/GAN) \;|\; Transformer, CNN + Self-Attention}
+  \skillRow{모델 학습}{사전학습 모델 파인튜닝 (Whisper 인코더·디코더, 도메인 적응) \;|\; 생성 모델 학습 (Diffusion, Flow Matching, VAE/GAN) \;|\; Transformer, CNN + Self-Attention}
   \skillRow{음성 AI}{TTS: Grad-TTS, VoiceFlow, VITS2, FastSpeech2, WaveGrad2, E2-TTS, F5-TTS \;|\; ASR: Whisper \;|\; LJSpeech, LibriTTS, VCTK, CPC3}
-  \skillRow{벡터 검색}{FAISS, cuVS (CAGRA, HNSW), LSH, kNN, OpenSearch kNN \;|\; 임베딩 기반 후보 검색, 후보 검색 → 재판정 파이프라인 \;|\; CUDA 기반 GPU 검색 가속}
+  \skillRow{벡터 검색}{FAISS, cuVS CAGRA (GPU ANN), HNSW, LSH, kNN, OpenSearch kNN}
   \skillRow{데이터}{SQL (MSSQL, SQLite), OpenSearch, 여러 데이터 소스 통합}
   \skillRow{Web}{React.js, JavaScript, Context API, Axios, JWT 인증}
   \skillRow{언어·프레임워크}{Python, C, C++, SQL, Bash \;|\; PyTorch, TensorFlow, NumPy, scikit-learn, Matplotlib}
@@ -156,7 +156,7 @@
         \resumeItem{BERT 기반 임베딩과 OpenSearch kNN 검색으로 SQL 생성에 필요한 맥락을 찾는 RAG 파이프라인 개발}
         % [검색 관점]
         \resumeItem{사용자 질문마다 가장 관련 있는 맥락을 찾아오는 임베딩 기반 검색(BERT + OpenSearch kNN) 구축}
-        \resumeItem{일반 대화를 LLM으로 바로 보내는 시맨틱 라우팅 레이어를 도입해 해당 질문의 응답 시간 90\% 단축}
+        \resumeItem{일반 대화와 쿼리 질문을 구분하는 시맨틱 라우팅 레이어를 도입해 일반 대화의 응답 시간 90\% 단축}
         \resumeItem{LLM 출력을 JSON 형식으로 제한하는 프롬프트를 설계해 SQL 파싱·실행과 오류 처리를 안정화}
         \resumeItem{LangChain 메모리로 토큰 길이를 제어하며 멀티턴 대화 관리, 대화 기록은 SQLite에 저장}
         \resumeItem{다국적 팀원들과 영어로 소통하며 요구사항을 조율하고 진행 상황 공유}
@@ -190,14 +190,14 @@
       \resumeItemListEnd
 
     \resumeProject
-      {InstantCoFFEA: GPU 기반 대규모 트래픽 상관 분석 가속}{2025 -- 현재}
+      {InstantCoFFEA: 임베딩 기반 대규모 검색(ANN) 파이프라인}{2025 -- 현재}
       {이화여자대학교 AISEC Lab \;|\; 제1저자 \;|\; 석사 학위논문}{arXiv Preprint \;·\; CISC-S 2026}
       \resumeItemListStart
-        \resumeItem{모든 쌍을 비교하는 기존 방식(DeepCoFFEA)의 $O(N^2)$ 병목과, 공격자 관측 규모·기저율 추정이 없던 기존 연구의 한계 분석}
-        \resumeItem{GPU 근사 최근접 이웃 검색(cuVS CAGRA)과 새 voting 방식으로 N = 20만에서 14.56배 가속, PR curve 기준 정확도도 향상}
+        \resumeItem{개요: 익명 통신망의 입구·출구 트래픽 중에서 같은 사용자를 찾는 문제. 기존 방식은 모든 쌍을 비교해 계산량이 컸음}
+        \resumeItem{CNN 기반 임베딩 네트워크로 각 흐름을 벡터로 바꿔, 같은 사용자의 흐름일수록 가깝게 놓이도록 구성}
+        \resumeItem{GPU 근사 최근접 이웃 검색(cuVS CAGRA)과 새 투표 방식으로 N = 20만에서 14.56배 가속, PR curve 기준 정확도도 향상}
         % [검색·추천 관점]
-        \resumeItem{20만 개 임베딩에서 GPU ANN으로 상위 후보만 검색한 뒤 후보 안에서 재판정하는 2단계 파이프라인 설계 (검색·추천 시스템의 후보 검색 → 랭킹 구조와 동일)}
-        \resumeItem{TorPS, Tor consensus, Tor 측정 연구, CAIDA 토폴로지 네 가지 데이터를 통합해 실제 환경의 흐름 수와 기저율 추정}
+        \resumeItem{GPU ANN(cuVS CAGRA)으로 상위 후보만 찾고 그 안에서 투표로 판정하는 검색 파이프라인 설계}
       \resumeItemListEnd
 
     \resumeProject

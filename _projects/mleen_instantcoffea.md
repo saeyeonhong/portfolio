@@ -27,7 +27,7 @@ permalink: /mle-en/instantcoffea/
     <span class="pj-label">Authors</span>
     <p><b><u>Saeyeon Hong</u></b>, Hyewon Kim, Md Saidur Rahman, Se Eun Oh</p>
     <span class="pj-label">Tags</span>
-    <div class="pj-tags"><span>CNN Embedding</span><span>CUDA</span><span>cuVS CAGRA</span><span>ANN Search</span><span>Candidate Retrieval</span><span>PyTorch</span><span>Simulation</span></div>
+    <div class="pj-tags"><span>Vector Search</span><span>ANN Search</span><span>cuVS CAGRA</span><span>PyTorch</span><span>Simulation</span></div>
   </aside>
 </div>
 

@@ -15,7 +15,7 @@ portfolio: mle-en
 
 <div class="speech-stack">
   <div class="speech-stack-row"><span class="speech-stack-label">Training</span><div class="speech-tags"><span>Pretrained Model Fine-tuning</span><span>Domain Adaptation</span><span>7 Generative Models Trained</span><span>Diffusion</span><span>Flow Matching</span><span>VAE/GAN</span><span>Transformer</span></div></div>
-  <div class="speech-stack-row"><span class="speech-stack-label">Vector Search</span><div class="speech-tags"><span>FAISS</span><span>cuVS CAGRA</span><span>HNSW</span><span>LSH</span><span>kNN</span><span>OpenSearch kNN</span><span>CUDA</span></div></div>
+  <div class="speech-stack-row"><span class="speech-stack-label">Vector Search</span><div class="speech-tags"><span>FAISS</span><span>cuVS CAGRA (GPU ANN)</span><span>HNSW</span><span>LSH</span><span>kNN</span><span>OpenSearch kNN</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">LLM Systems</span><div class="speech-tags"><span>LangChain</span><span>RAG</span><span>BERT Embedding</span><span>Semantic Routing</span><span>Structured Output</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">Languages</span><div class="speech-tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>C/C++</span><span>SQL</span><span>Docker</span><span>AWS</span><span>Linux GPU Server</span><span>Git</span></div></div>
 </div>

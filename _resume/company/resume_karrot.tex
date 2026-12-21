@@ -1,0 +1,194 @@
+%-------------------------
+% RESUME — 당근 [2027 당근 ML] Software Engineer, Machine Learning (석사, 신입)
+% Company versions in company/ are cut-down copies of this file.
+% Compile: XeLaTeX
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{fontspec} % 한글 (XeLaTeX)
+\setmainfont{Noto Sans CJK KR}[BoldFont={* Bold}]
+\XeTeXlinebreaklocale "ko"
+\XeTeXlinebreakskip = 0pt plus 1pt
+\XeTeXlinebreaklocale "ko"
+\XeTeXlinebreakskip = 0pt plus 1pt
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.55in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\linespread{1.04}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Colors
+\definecolor{accent}{RGB}{0,0,0}
+\definecolor{muted}{RGB}{0,0,0}
+
+% Section style: accent color + thin rule
+\titleformat{\section}{
+  \vspace{2pt}\raggedright\large\bfseries
+}{}{0em}{}[\titlerule\vspace{-1pt}]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+%-------------------------
+% Custom commands
+
+% Bullet item
+\newcommand{\resumeItem}[1]{\item{#1}}
+
+% 빈칸 표시 (제출 전 채우기)
+\newcommand{\blank}[1]{\textcolor{red}{[#1]}}
+
+% Heading with 2x2 layout: {title}{right}{sub}{sub-right}
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      {\small #3} & {\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+% Project heading: {title}{period}{affiliation/result}{venue}
+\newcommand{\resumeProject}[4]{
+  \item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      {\small #3} & {\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+% Skill row: {label}{content}
+\newcommand{\skillRow}[2]{\textbf{\small #1} & {\small #2} \\[1pt]}
+
+% Paper: {title}{authors}{venue}
+\newcommand{\resumePaper}[3]{
+  \item\small{\textbf{#1}\\ {\color{muted}#2} \hfill \textit{#3}}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}, itemsep=4pt, topsep=1pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, itemsep=0.5pt, topsep=2pt, label={\textbullet}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  {\LARGE\textbf{홍세연 Saeyeon Hong}} & \small\href{mailto:sally99h@gmail.com}{sally99h@gmail.com} \\[4pt]
+  \small 지원 포지션: Software Engineer, Machine Learning (석사, 신입) & \small Portfolio: \href{https://saeyeonhong.github.io/portfolio/mle/}{saeyeonhong.github.io/portfolio/mle} \\
+\end{tabular*}
+
+\vspace{6pt}
+{\small \textbf{임베딩 기반 대규모 후보 검색 시스템}과 \textbf{모델 학습·파인튜닝} 경험이 있는 ML 엔지니어 홍세연입니다. \textbf{GPU 벡터 검색으로 20만 규모 트래픽 분석을 14.56배 가속}하는 연구와, \textbf{TTS 모델 7종을 직접 학습해 음성 데이터 유출 위험을 측정}하는 연구를 했습니다.}
+
+%-----------SKILLS-----------------
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
+  \skillRow{벡터 검색}{FAISS, cuVS CAGRA (GPU ANN), HNSW, LSH, OpenSearch kNN}
+  \skillRow{모델 학습}{Whisper 파인튜닝 \;|\; 생성 모델 학습 (Diffusion, Flow Matching, VAE/GAN)}
+  \skillRow{LLM \& Agents}{RAG, JSON 구조화 출력, 시맨틱 라우팅, LangChain \;|\; Claude Code, MCP}
+  \skillRow{언어·프레임워크}{Python, C, C++, SQL, Bash \;|\; PyTorch, TensorFlow, NumPy, scikit-learn \;|\; React.js}
+  \skillRow{데이터·인프라}{MSSQL, SQLite, OpenSearch \;|\; Linux GPU 서버 (NVIDIA RTX A6000), AWS, Docker, Git}
+\end{tabularx}
+\vspace{-6pt}
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {이화여자대학교 대학원 \;—\; 인공지능학과 석사}{2025.03 -- 2027.02 (졸업 예정)}
+      {GPA 3.74/4.0 (4.02/4.3) \;|\; AISEC Lab, 지도교수: 오세은}{서울}
+    \resumeSubheading
+      {이화여자대학교 \;—\; 기계·바이오공학 학사}{2019.03 -- 2024.08}
+      {GPA 3.37/4.0 (3.62/4.3) \;|\; 홍콩침례대학교 교환학생 (2022.09 -- 2023.08)}{서울}
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH-----------------
+\section{Research \& Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProject
+      {InstantCoFFEA: 임베딩 기반 대규모 검색(ANN) 파이프라인}{2025 -- 현재}
+      {이화여자대학교 AISEC Lab \;|\; 제1저자 \;|\; 석사 학위논문}{arXiv Preprint \;·\; CISC-S 2026}
+      \resumeItemListStart
+        \resumeItem{개요: 익명 통신망의 입구·출구 트래픽 중에서 같은 사용자를 찾는 문제. 기존 방식은 모든 쌍을 비교해 계산량이 컸음}
+        \resumeItem{CNN 기반 임베딩 네트워크로 각 흐름을 벡터로 바꿔, 같은 사용자의 흐름일수록 가깝게 놓이도록 구성}
+        \resumeItem{GPU ANN(cuVS CAGRA)으로 상위 후보만 찾고 그 안에서 투표로 판정하는 검색 파이프라인 설계}
+        \resumeItem{N = 20만에서 기존 방식(DeepCoFFEA) 대비 14.56배 빠르고, PR curve 기준 정확도도 향상}
+      \resumeItemListEnd
+
+    \resumeProject
+      {DurMI: 음성 합성(TTS) 모델의 학습 데이터 추론 공격}{2025.03 -- 현재}
+      {이화여자대학교 AISEC Lab \;|\; 공동 제2저자 \;|\; PCT 국제특허 출원}{ACM AsiaCCS 2027 (게재 예정)}
+      \resumeItemListStart
+        \resumeItem{Grad-TTS, VITS2, F5-TTS 등 TTS 모델 7종을 LJSpeech·LibriTTS·VCTK로 직접 학습}
+        \resumeItem{Duration Predictor의 duration loss를 판별 신호로 제안해, 단일 forward pass로 학습 데이터 여부를 판별}
+        \resumeItem{기존 공격 대비 50--100배 빠르고 더 정확하며, DP-SGD 방어 하에서도 AUC 98\% 이상}
+      \resumeItemListEnd
+
+    \resumeProject
+      {LLM 기반 적대적 악성코드 생성 (Malware)}{2025.06 -- 2025.08}
+      {미국 UT El Paso IQSeC Lab 방문연구원}{ACSAC 2025 (Poster)}
+      \resumeItemListStart
+        \resumeItem{SHAP으로 탐지기(EMBER)의 핵심 특징을 찾고, LLM이 실행 가능한 악성코드를 작성하는 파이프라인 설계}
+        \resumeItem{특징 공간 성공률 87.2\%(기존 71.39\%), LLM 결과를 실제 실행 파일로 직접 검증해 성능 하락 원인 분석}
+      \resumeItemListEnd
+
+
+
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {FPT Software \;—\; 머신러닝 엔지니어 인턴}{2024.06 -- 2024.08}
+      {기업 데이터베이스를 자연어로 조회하는 대화형 LLM 시스템}{베트남 하노이}
+      \resumeItemListStart
+        \resumeItem{사용자 질문마다 가장 관련 있는 맥락을 찾아오는 임베딩 기반 검색(BERT + OpenSearch kNN)으로 RAG 구축}
+        \resumeItem{일반 대화와 쿼리 질문을 구분하는 시맨틱 라우팅 레이어를 도입해 일반 대화의 응답 시간 90\% 단축}
+              \resumeItemListEnd
+    \item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{369 Hold'em Pub \;—\; 프론트엔드 개발자 (프리랜서)} & \small 2024.05 -- 2024.06 \\
+    \end{tabular*}\vspace{-3pt}
+      \resumeItemListStart
+        \resumeItem{클라이언트와 직접 요구사항을 정리하고, 회원 50명 이상이 사용한 React.js 사이트 개발·배포 (JWT, 본인인증)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------Publications-----------------
+\section{Publications}
+  \begin{itemize}[leftmargin=14pt, itemsep=1pt, topsep=2pt, label={\textbullet}]\small
+    \item DurMI: An Efficient Duration-Based Membership Inference Attack against TTS \hfill \textit{AsiaCCS 2027, 공동 제2저자}
+    \item InstantCoFFEA: Fast and accurate Tor flow correlation at realistic scale \hfill \textit{arXiv 2026 · CISC-S 2026, 제1저자}
+    \item LLM-Guided Adversarial Feature-to-Executable Malware Generation \hfill \textit{ACSAC 2025 Poster, 제1저자}
+    \item Domain-Adapted ASR with DNNs for Enhanced Speech Intelligibility Prediction \hfill \textit{Clarity Workshop 2025, 제3저자}
+  \end{itemize}
+
+\end{document}

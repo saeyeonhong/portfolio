@@ -115,9 +115,9 @@
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
   \skillRow{Agentic AI}{RAG, tool use, MCP, structured output (JSON), semantic routing, multi-turn memory, prompt engineering, LangChain}
   \skillRow{Dev Tools}{Claude Code (shared CLAUDE.md project guides), MCP-connected knowledge base (Obsidian)}
-  \skillRow{Training}{Pretrained model fine-tuning (Whisper encoder--decoder, domain adaptation) \;|\; trained 7 generative TTS models (Diffusion, Flow Matching, VAE/GAN) \;|\; Transformer, CNN + Self-Attention}
+  \skillRow{Training}{Pretrained model fine-tuning (Whisper encoder--decoder, domain adaptation) \;|\; generative model training (Diffusion, Flow Matching, VAE/GAN) \;|\; Transformer, CNN + Self-Attention}
   \skillRow{Voice AI}{TTS: Grad-TTS, VoiceFlow, VITS2, FastSpeech2, WaveGrad2, E2-TTS, F5-TTS \;|\; ASR: Whisper \;|\; LJSpeech, LibriTTS, VCTK, CPC3}
-  \skillRow{Vector Search}{FAISS, cuVS (CAGRA, HNSW), LSH, kNN, OpenSearch kNN \;|\; embedding-based candidate retrieval, retrieve-then-rescore pipelines \;|\; CUDA-accelerated GPU search}
+  \skillRow{Vector Search}{FAISS, cuVS CAGRA (GPU ANN), HNSW, LSH, kNN, OpenSearch kNN}
   \skillRow{Data}{SQL (MSSQL, SQLite), OpenSearch, multi-source data integration}
   \skillRow{Web}{React.js, JavaScript, Context API, Axios, JWT authentication}
   \skillRow{Languages}{Python, C, C++, SQL, Bash \;|\; PyTorch, TensorFlow, NumPy, scikit-learn, Matplotlib}
@@ -155,7 +155,7 @@
         \resumeItem{Developed a RAG pipeline with BERT-based embeddings and OpenSearch kNN search to ground SQL generation in company data}
         % [Search framing]
         \resumeItem{Built embedding-based retrieval (BERT + OpenSearch kNN) that fetches the most relevant context for each user query before generation}
-        \resumeItem{Added a semantic routing layer that sends small talk straight to the LLM, cutting response time by 90\% for those queries}
+        \resumeItem{Added a semantic routing layer that separates small talk from database queries, cutting response time for small talk by 90\%}
         \resumeItem{Designed prompts that constrain LLM output to JSON, stabilizing SQL parsing, execution, and error handling}
         \resumeItem{Managed multi-turn dialogue with LangChain memory under token-length control; stored conversation history in SQLite}
         \resumeItem{Worked in English with a multinational team to align on requirements and share progress}
@@ -189,14 +189,14 @@
       \resumeItemListEnd
 
     \resumeProject
-      {InstantCoFFEA: GPU-Accelerated Large-Scale Traffic Correlation}{2025 -- Present}
+      {InstantCoFFEA: Embedding-Based Large-Scale Search (ANN) Pipeline}{2025 -- Present}
       {AISEC Lab, Ewha Womans University \;|\; First author \;|\; M.S. thesis}{arXiv Preprint \;·\; CISC-S 2026}
       \resumeItemListStart
-        \resumeItem{Identified the $O(N^2)$ all-pairs bottleneck of DeepCoFFEA and the missing estimates of adversary flow count and base rate in prior work}
-        \resumeItem{Built an ANN-integrated framework on GPU (cuVS CAGRA) and redesigned the voting scheme: 14.56× faster at N = 200K, outperforming DeepCoFFEA on the PR curve}
+        \resumeItem{Overview: find the same user among entry and exit traffic of an anonymity network. Prior methods compared every pair, which was costly}
+        \resumeItem{Turned each flow into a vector with a CNN-based embedding network so flows from the same user sit close together}
+        \resumeItem{Combined GPU ANN search (cuVS CAGRA) with a new voting scheme: 14.56× faster at N = 200K, outperforming DeepCoFFEA on the PR curve}
         % [Search/recommendation framing]
-        \resumeItem{Designed a two-stage retrieve-then-rescore pipeline: embed 200K items, retrieve top-k candidates with GPU ANN search, then re-score only those candidates, the same structure as candidate generation and ranking in search and recommendation}
-        \resumeItem{Combined four data sources (TorPS, Tor consensus, Tor measurement studies, CAIDA topology) to estimate realistic flow counts and base rates}
+        \resumeItem{Designed a search pipeline that retrieves only the top candidates with GPU ANN (cuVS CAGRA) and decides among them by voting}
       \resumeItemListEnd
 
     \resumeProject

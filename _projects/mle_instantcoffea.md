@@ -27,7 +27,7 @@ permalink: /mle/instantcoffea/
     <span class="pj-label">Authors</span>
     <p><b><u>Saeyeon Hong</u></b>, Hyewon Kim, Md Saidur Rahman, Se Eun Oh</p>
     <span class="pj-label">Tags</span>
-    <div class="pj-tags"><span>CNN Embedding</span><span>CUDA</span><span>cuVS CAGRA</span><span>ANN Search</span><span>Candidate Retrieval</span><span>PyTorch</span><span>Simulation</span></div>
+    <div class="pj-tags"><span>Vector Search</span><span>ANN Search</span><span>cuVS CAGRA</span><span>PyTorch</span><span>Simulation</span></div>
   </aside>
 </div>
 
@@ -46,7 +46,7 @@ DeepCoFFEA는 입구와 출구의 모든 흐름 쌍을 하나하나 비교합니
 <div class="pj-figure" style="margin: 0.5rem 0 1.6rem;"><img src="{{ '/assets/img/instantcoffea_system_overview.png' | relative_url }}" alt="InstantCoFFEA system overview"></div>
 
 
-비교 방식 자체를 바꿨습니다. 먼저 입구와 출구의 각 트래픽 흐름을 CNN 기반 임베딩 네트워크로 벡터로 바꿔, 같은 사용자의 흐름일수록 가까운 위치에 놓이게 했습니다. 그다음 GPU 기반 그래프 근사 최근접 이웃 검색인 cuVS CAGRA로 가까운 후보만 빠르게 찾고, 그 후보들 안에서만 최종 판정(voting)을 내리도록 방식을 다시 설계했습니다. 이렇게 해서 N = 20만 규모에서 기존 대비 14.56배 빨라졌고, PR curve 기준 정확도도 DeepCoFFEA를 앞섰습니다.
+비교 방식 자체를 바꿨습니다. 먼저 입구와 출구의 각 트래픽 흐름을 CNN 기반 임베딩 네트워크로 벡터로 바꿔, 같은 사용자의 흐름일수록 가까운 위치에 놓이게 했습니다. 그다음 GPU 기반 그래프 근사 최근접 이웃 검색인 cuVS CAGRA로 가까운 후보만 빠르게 찾고, 그 후보들 안에서만 투표로 최종 판정을 내리도록 방식을 다시 설계했습니다. 이렇게 해서 N = 20만 규모에서 기존 대비 14.56배 빨라졌고, PR curve 기준 정확도도 DeepCoFFEA를 앞섰습니다.
 
 이 구조는 검색·추천 시스템과 같습니다. 수많은 아이템을 임베딩한 뒤 벡터 검색으로 후보를 추리고(candidate retrieval), 추린 후보 안에서만 정밀하게 판단하는(ranking) 2단계 파이프라인입니다.
 

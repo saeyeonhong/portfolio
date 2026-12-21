@@ -12,7 +12,7 @@ sitemap: false
 
 <div class="speech-stack">
   <div class="speech-stack-row"><span class="speech-stack-label">음성 AI</span><div class="speech-tags"><span>TTS 모델 학습</span><span>Grad-TTS</span><span>VoiceFlow</span><span>VITS2</span><span>FastSpeech2</span><span>WaveGrad2</span><span>E2-TTS</span><span>F5-TTS</span><span>ASR</span><span>Whisper</span></div></div>
-  <div class="speech-stack-row"><span class="speech-stack-label">딥러닝</span><div class="speech-tags"><span>PyTorch</span><span>CUDA</span><span>Model Training</span><span>Fine-tuning</span><span>Transformer</span><span>Diffusion</span><span>Flow Matching</span></div></div>
+  <div class="speech-stack-row"><span class="speech-stack-label">딥러닝</span><div class="speech-tags"><span>PyTorch</span><span>Model Training</span><span>Fine-tuning</span><span>Transformer</span><span>Diffusion</span><span>Flow Matching</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">LLM</span><div class="speech-tags"><span>LangChain</span><span>RAG</span><span>OpenSearch</span><span>BERT Embedding</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">언어·도구</span><div class="speech-tags"><span>Python</span><span>C/C++</span><span>Bash</span><span>Git</span><span>Docker</span><span>Linux</span><span>MSSQL</span><span>SQLite</span></div></div>
 </div>
