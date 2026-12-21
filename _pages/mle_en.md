@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /mle-en/
-title: Machine Learning Engineer
-description: I fine-tune pretrained models, train generative models from scratch, accelerate large-scale search with GPUs and vector indexes, and build LLM systems.
+title: Portfolio
+description: I train and fine-tune models to push their performance, and build systems that process large-scale data fast.
 nav: false
 sitemap: false
 portfolio: mle-en

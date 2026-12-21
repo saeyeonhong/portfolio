@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /mle/
-title: ML 엔지니어
-description: 사전학습 모델을 파인튜닝하고 생성 모델을 직접 학습하며, GPU·벡터 검색으로 대규모 연산을 가속하고, LLM 시스템을 만듭니다.
+title: 포트폴리오
+description: 모델을 직접 학습하고 파인튜닝해 성능을 끌어올리고, 대규모 데이터를 빠르게 처리하는 시스템을 만들어 왔습니다.
 nav: false
 sitemap: false
 portfolio: mle
@@ -16,7 +16,7 @@ portfolio: mle
   <div class="speech-stack-row"><span class="speech-stack-label">학습·튜닝</span><div class="speech-tags"><span>Pretrained Model Fine-tuning</span><span>Domain Adaptation</span><span>생성 모델 7종 학습</span><span>Diffusion</span><span>Flow Matching</span><span>VAE/GAN</span><span>Transformer</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">벡터 검색</span><div class="speech-tags"><span>FAISS</span><span>cuVS CAGRA</span><span>HNSW</span><span>LSH</span><span>kNN</span><span>OpenSearch kNN</span><span>CUDA GPU 가속</span></div></div>
   <div class="speech-stack-row"><span class="speech-stack-label">LLM 시스템</span><div class="speech-tags"><span>LangChain</span><span>RAG</span><span>BERT Embedding</span><span>Semantic Routing</span><span>Structured Output</span></div></div>
-  <div class="speech-stack-row"><span class="speech-stack-label">언어·도구</span><div class="speech-tags"><span>Python</span><span>PyTorch</span><span>C/C++</span><span>SQL</span><span>Docker</span><span>AWS</span><span>Linux GPU 서버</span><span>Git</span></div></div>
+  <div class="speech-stack-row"><span class="speech-stack-label">언어·도구</span><div class="speech-tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>C/C++</span><span>SQL</span><span>Docker</span><span>AWS</span><span>Linux GPU 서버</span><span>Git</span></div></div>
 </div>
 
 <div class="speech-list">
