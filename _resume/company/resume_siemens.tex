@@ -1,0 +1,179 @@
+%-------------------------
+% Resume in Latex
+% Original Author : Sourabh Bajaj
+% Adaptation : Hyunggi Chang
+% License : MIT
+% 컴파일: XeLaTeX (Overleaf: Menu > Compiler > XeLaTeX)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{fontspec} % 한글 (XeLaTeX)
+\setmainfont{Latin Modern Roman}[SmallCapsFont={Latin Modern Roman Caps}] % default LaTeX (Computer Modern) look
+\XeTeXlinebreaklocale "ko"
+\XeTeXlinebreakskip = 0pt plus 1pt
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\linespread{1.10}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Colors
+\definecolor{accent}{RGB}{0,0,0}
+\definecolor{muted}{RGB}{0,0,0}
+
+% Section style: accent color + thin rule
+\titleformat{\section}{
+  \vspace{2pt}\raggedright\large\bfseries
+}{}{0em}{}[\titlerule\vspace{-1pt}]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+%-------------------------
+% Custom commands
+
+% Bullet item
+\newcommand{\resumeItem}[1]{\item{#1}}
+
+% Heading with 2x2 layout: {title}{right}{sub}{sub-right}
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      {\small #3} & {\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+% Project heading: {title}{period}{affiliation/result}{venue}
+\newcommand{\resumeProject}[4]{
+  \item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      {\small #3} & {\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+% Skill row: {label}{content}
+\newcommand{\skillRow}[2]{\textbf{\small #1} & {\small #2} \\[3pt]}
+
+% Paper: {title}{authors}{venue}
+\newcommand{\resumePaper}[3]{
+  \item\small{\textbf{#1}\\ {\color{muted}#2} \hfill \textit{#3}}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}, itemsep=6pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, itemsep=1.5pt, topsep=3pt, label={\textbullet}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  {\LARGE\textbf{Saeyeon Hong}} & \small\href{mailto:sally99h@gmail.com}{sally99h@gmail.com} \\[4pt]
+  \small Position: ICX Engineer, Intelligence Center X & \small Portfolio: \href{https://saeyeonhong.github.io/portfolio/mle-en/}{saeyeonhong.github.io/portfolio/mle-en} \\
+\end{tabular*}
+
+\vspace{6pt}
+{\small M.S. in AI (Feb 2027) with a B.S. in Mechanical and Biomedical Engineering. Built an LLM system over enterprise databases at FPT Software and a client web app as a freelancer. Fluent in Korean and English.}
+
+%-----------SKILLS-----------------
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
+  \skillRow{Agentic AI}{RAG, tool use, MCP, structured output, semantic routing, multi-turn memory, LangChain}
+  \skillRow{Dev Tools}{Claude Code (shared CLAUDE.md project guides), MCP-connected knowledge base (Obsidian)}
+  \skillRow{Data}{SQL (MSSQL, SQLite), OpenSearch, FAISS, vector search (cuVS), multi-source data integration}
+  \skillRow{ML}{PyTorch, TensorFlow, fine-tuning pretrained models, training generative models}
+  \skillRow{Web \& Infra}{React.js, JavaScript, JWT auth \;|\; AWS, Docker, Linux, Git, CUDA}
+\end{tabularx}
+\vspace{-6pt}
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {FPT Software \;—\; Machine Learning Engineer Intern}{Jun 2024 -- Aug 2024}
+      {LLM system that answers questions over enterprise databases}{Hanoi, Vietnam}
+      \resumeItemListStart
+        \resumeItem{Built an end-to-end LLM system that turns questions into SQL and runs it on enterprise databases}
+        \resumeItem{Grounded the LLM in company data with RAG (BERT + OpenSearch kNN) and structured JSON output}
+        \resumeItem{Added semantic routing to cut small-talk latency by 90\%; kept multi-turn context with LangChain}
+        \resumeItem{Worked in English with a multinational team to align on requirements and share progress}
+      \resumeItemListEnd
+    \resumeSubheading
+      {369 Hold'em Pub \;—\; Frontend Developer (Freelance)}{May 2024 -- Jun 2024}
+      {Customer-facing membership website, built and shipped for a local business}{Seoul, Korea}
+      \resumeItemListStart
+        \resumeItem{Worked directly with the client on requirements; built and shipped a React.js site used by 50+ members}
+        \resumeItem{Built ranking board, point management, sign-up validation, phone verification, and JWT authentication}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------Projects-----------------
+\section{Selected Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProject
+      {InstantCoFFEA: Modeling Real-World Scale from Multiple Data Sources}{2025 -- Present}
+      {AISEC Lab, Ewha Womans University \;|\; M.S. thesis}{arXiv Preprint \;·\; CISC-S 2026}
+      \resumeItemListStart
+        \resumeItem{Combined four data sources (TorPS, Tor consensus, measurements, CAIDA) to estimate real-world scale}
+        \resumeItem{Replaced $O(N^2)$ all-pairs matching with GPU vector search: 14.56× faster at 200K, more accurate}
+      \resumeItemListEnd
+
+    \resumeProject
+      {LLM-Guided Adversarial Malware Generation}{Jun 2025 -- Aug 2025}
+      {Visiting Researcher, University of Texas at El Paso}{ACSAC 2025 (Poster)}
+      \resumeItemListStart
+        \resumeItem{SHAP picks features; an LLM writes malware that evades the EMBER detector: 87.2\% vs. 71.39\% before}
+        \resumeItem{Found why success fell to 55.14\% on real binaries by checking outputs against actual behavior}
+      \resumeItemListEnd
+
+    \resumeProject
+      {DurMI: Probing What Voice Models Memorize}{Mar 2025 -- Present}
+      {AISEC Lab, Ewha Womans University \;|\; PCT patent filed}{ACM AsiaCCS 2027 (to appear)}
+      \resumeItemListStart
+        \resumeItem{Trained 7 TTS models; detected training data in one forward pass, 50--100× faster than prior work}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Ewha Womans University \;—\; M.S. in Artificial Intelligence}{Mar 2025 -- Feb 2027 (expected)}
+      {GPA 3.74/4.0 \;|\; Teaching Assistant: Intro to AI, Computer Algorithms}{Seoul, Korea}
+    \resumeSubheading
+      {Ewha Womans University \;—\; B.S. in Mechanical and Biomedical Engineering}{Mar 2019 -- Aug 2024}
+      {GPA 3.37/4.0 \;|\; Exchange student, Hong Kong Baptist University (Sep 2022 -- Aug 2023)}{Seoul, Korea}
+  \resumeSubHeadingListEnd
+
+\end{document}

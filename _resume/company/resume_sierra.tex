@@ -18,7 +18,7 @@
 \usepackage{tabularx}
 \usepackage{amsmath}
 \usepackage{fontspec} % 한글 (XeLaTeX)
-\setmainfont{Noto Sans CJK KR}[BoldFont={* Bold}]
+\setmainfont{Latin Modern Roman}[SmallCapsFont={Latin Modern Roman Caps}] % default LaTeX (Computer Modern) look
 \XeTeXlinebreaklocale "ko"
 \XeTeXlinebreakskip = 0pt plus 1pt
 
@@ -44,27 +44,27 @@
 \exhyphenpenalty=10000
 
 % Colors
-\definecolor{accent}{RGB}{31,78,140}
-\definecolor{muted}{RGB}{95,95,95}
+\definecolor{accent}{RGB}{0,0,0}
+\definecolor{muted}{RGB}{0,0,0}
 
 % Section style: accent color + thin rule
 \titleformat{\section}{
-  \vspace{2pt}\color{accent}\raggedright\large\bfseries
-}{}{0em}{}[\color{accent!60}\titlerule\vspace{-1pt}]
+  \vspace{2pt}\scshape\raggedright\large
+}{}{0em}{}[\titlerule\vspace{-1pt}]
 \titlespacing*{\section}{0pt}{10pt}{6pt}
 
 %-------------------------
 % Custom commands
 
 % Bullet item
-\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeItem}[1]{\item{#1}}
 
 % Heading with 2x2 layout: {title}{right}{sub}{sub-right}
 \newcommand{\resumeSubheading}[4]{
   \item
     \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \small #2 \\
-      {\small\color{muted}#3} & {\small\color{muted}#4} \\
+      {\small\itshape #3} & {\small\itshape #4} \\
     \end{tabular*}\vspace{-3pt}
 }
 
@@ -73,7 +73,7 @@
   \item
     \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \small #2 \\
-      {\small\color{muted}#3} & {\small\color{accent}\textbf{#4}} \\
+      {\small\itshape #3} & {\small\itshape #4} \\
     \end{tabular*}\vspace{-3pt}
 }
 
@@ -87,7 +87,7 @@
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}, itemsep=5pt, topsep=2pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, itemsep=1pt, topsep=3pt, label={\color{accent}\textbullet}]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt, itemsep=1pt, topsep=3pt, label={\textbullet}]}
 \newcommand{\resumeItemListEnd}{\end{itemize}}
 
 %-------------------------------------------
@@ -106,7 +106,7 @@
 
 %-----------SKILLS-----------------
 \section{Skills}
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}X@{}}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X@{}}
   \skillRow{LLM \& Agents}{\textbf{RAG}, semantic routing, structured output, multi-turn memory, prompting, LangChain, Claude Code}
   \skillRow{Web}{\textbf{React.js}, JavaScript, Context API, Axios, JWT authentication}
   \skillRow{Data \& Infra}{Python, PyTorch, SQL (MSSQL, SQLite), OpenSearch, FAISS, CUDA \;|\; Linux, AWS, Docker, Git}
@@ -120,19 +120,19 @@
       {FPT Software \;—\; Machine Learning Engineer Intern}{Jun 2024 -- Aug 2024}
       {Conversational LLM system for querying enterprise databases in natural language}{Hanoi, Vietnam}
       \resumeItemListStart
-        \resumeItem{Built an \textbf{end-to-end conversational LLM system} that turns questions into SQL, runs it, and answers}
-        \resumeItem{Added \textbf{semantic routing} that sends small talk straight to the LLM, \textbf{cutting its latency by 90\%}}
-        \resumeItem{Grounded SQL with a \textbf{RAG pipeline} (BERT + OpenSearch kNN) and \textbf{structured JSON output} for reliable execution}
-        \resumeItem{Kept \textbf{multi-turn} context with LangChain memory under token-length control}
+        \resumeItem{Built an end-to-end conversational LLM system that turns questions into SQL, runs it, and answers}
+        \resumeItem{Added semantic routing that sends small talk straight to the LLM, cutting its latency by 90\%}
+        \resumeItem{Grounded SQL with a RAG pipeline (BERT + OpenSearch kNN) and structured JSON output}
+        \resumeItem{Kept multi-turn context with LangChain memory under token-length control}
         \resumeItem{Collaborated in English with a multinational team to align on requirements and share progress}
       \resumeItemListEnd
     \resumeSubheading
       {369 Hold'em Pub \;—\; Frontend Developer (Freelance)}{May 2024 -- Jun 2024}
       {Customer-facing membership website, built and shipped for a local business}{Seoul, Korea}
       \resumeItemListStart
-        \resumeItem{Worked \textbf{directly with the client} on requirements; built and \textbf{shipped} a React.js site used by \textbf{50+ members}}
+        \resumeItem{Worked directly with the client on requirements; built and shipped a React.js site used by 50+ members}
         \resumeItem{Built a live ranking board, member point management, and a sign-up flow validating 10+ fields}
-        \resumeItem{Implemented phone verification and \textbf{JWT authentication} with automatic token refresh via an Axios interceptor}
+        \resumeItem{Implemented phone verification and JWT authentication with automatic token refresh}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -144,23 +144,23 @@
       {LLM-Guided Generation Pipeline}{Jun 2025 -- Aug 2025}
       {Visiting Researcher, University of Texas at El Paso}{ACSAC 2025 (Poster)}
       \resumeItemListStart
-        \resumeItem{SHAP picks target features, then \textbf{an LLM writes working executables}: 87.2\% success vs. 71.39\% before}
-        \resumeItem{Tracked down why success dropped to 55.14\% on real binaries: some feature changes were too large to implement}
+        \resumeItem{SHAP picks target features, then an LLM writes working executables: 87.2\% success vs. 71.39\% before}
+        \resumeItem{Found why success fell to 55.14\% on real binaries: some changes were too large to build}
       \resumeItemListEnd
 
     \resumeProject
       {DurMI: Probing What Voice Models Memorize}{Mar 2025 -- Present}
       {AISEC Lab, Ewha Womans University \;|\; PCT patent filed}{ACM AsiaCCS 2027 (to appear)}
       \resumeItemListStart
-        \resumeItem{\textbf{Trained 7 TTS models} across Diffusion, Flow Matching, and VAE/GAN (Grad-TTS, VITS2, F5-TTS, etc.)}
-        \resumeItem{Detects training data in a \textbf{single forward pass}, \textbf{50--100× faster} than prior work (AUC 98\%+)}
+        \resumeItem{Trained 7 TTS models across Diffusion, Flow Matching, and VAE/GAN (Grad-TTS, VITS2, F5-TTS, etc.)}
+        \resumeItem{Detects training data in a single forward pass, 50--100× faster than prior work (AUC 98\%+)}
       \resumeItemListEnd
 
     \resumeProject
       {Adapting Speech Recognition to a New Domain: Hearing-Aid Audio}{2025}
       {AISEC Lab × Purdue Univ. \;|\; \textbf{Top 5 in CPC3 challenge}}{Clarity Workshop 2025}
       \resumeItemListStart
-        \resumeItem{\textbf{Fine-tuned Whisper end to end} on hearing-aid audio, \textbf{reducing error by $\sim$18\%} over the standard metric}
+        \resumeItem{Fine-tuned Whisper end to end on hearing-aid audio, reducing error by $\sim$18\% over the standard metric}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd

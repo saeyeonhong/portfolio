@@ -1,8 +1,8 @@
 # AI 리서치 엔지니어 홍세연
 
-email: sally99h@gmail.com 
-
-portfilo: saeyeonhong.github.io/portfolio/mle
+- email: sally99h@gmail.com 
+- github: saeyeonhong.github
+- portfilo: saeyeonhong.github.io/portfolio/mle
 
 
 ## Summary

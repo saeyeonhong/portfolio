@@ -27,7 +27,7 @@ permalink: /mle-en/instantcoffea/
     <span class="pj-label">Authors</span>
     <p><b><u>Saeyeon Hong</u></b>, Hyewon Kim, Md Saidur Rahman, Se Eun Oh</p>
     <span class="pj-label">Tags</span>
-    <div class="pj-tags"><span>CUDA</span><span>cuVS CAGRA</span><span>ANN Search</span><span>Vector Search</span><span>PyTorch</span><span>Simulation</span></div>
+    <div class="pj-tags"><span>CNN Embedding</span><span>CUDA</span><span>cuVS CAGRA</span><span>ANN Search</span><span>Candidate Retrieval</span><span>PyTorch</span><span>Simulation</span></div>
   </aside>
 </div>
 
@@ -43,7 +43,9 @@ DeepCoFFEA compares every possible pair of entry and exit flows. With N flows, t
 
 ## Search for close candidates instead of every pair
 
-I changed how the comparison works. After embedding each flow, the framework uses cuVS CAGRA, a GPU graph-based approximate nearest neighbor index, to retrieve only the closest candidates, and I redesigned the voting scheme to make the final decision among those candidates. At N = 200K, this is 14.56× faster than the prior approach and outperforms DeepCoFFEA on the precision–recall curve.
+I changed how the comparison works. First, a CNN-based embedding network turns each entry and exit flow into a vector, placing flows from the same user close together. Then cuVS CAGRA, a GPU graph-based approximate nearest neighbor index, retrieves only the closest candidates, and I redesigned the voting scheme to make the final decision among those candidates alone. At N = 200K, this is 14.56× faster than the prior approach and outperforms DeepCoFFEA on the precision–recall curve.
+
+This is the same structure as search and recommendation systems: embed a large pool of items, narrow it down with vector search (candidate retrieval), then make the precise decision only among those candidates (ranking).
 
 <div class="pj-figure" style="margin: 0.5rem 0 1.6rem;"><img src="{{ '/assets/img/instantcoffea_system_overview.png' | relative_url }}" alt="InstantCoFFEA system overview"></div>
 

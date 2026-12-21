@@ -47,8 +47,8 @@
   author       = {Hong, Saeyeon and Kim, Hyewon and Rahman, Md Saidur and Oh, Se Eun},
   year         = {2026},
   venue_label  = {석사 학위논문 · arXiv Preprint · CISC-S 2026},
-  oneliner     = {모든 쌍을 비교하던 O(N²) 연산을 GPU 근사 최근접 이웃 검색으로 바꿔, 20만 규모에서 14.56배 빠르면서도 더 정확한 트래픽 상관 분석을 만들었습니다.},
-  tags         = {CUDA, cuVS CAGRA, ANN Search, Vector Search, PyTorch, 대규모 연산 가속},
+  oneliner     = {트래픽 흐름을 CNN으로 임베딩하고 GPU 벡터 검색으로 후보만 추린 뒤 재판정하는 검색 구조로 바꿔, 20만 규모에서 14.56배 빠르면서도 더 정확해졌습니다.},
+  tags         = {CNN Embedding, ANN Search, cuVS CAGRA, CUDA, Candidate Retrieval, PyTorch},
   project      = {/mle/instantcoffea/},
   preview      = {instantcoffea.png},
   mle          = {true}
@@ -107,8 +107,8 @@
   author       = {Hong, Saeyeon and Kim, Hyewon and Rahman, Md Saidur and Oh, Se Eun},
   year         = {2026},
   venue_label  = {M.S. Thesis · arXiv Preprint · CISC-S 2026},
-  oneliner     = {Replaced an O(N²) all-pairs comparison with GPU approximate nearest neighbor search, making traffic correlation 14.56× faster at 200K flows while also improving accuracy.},
-  tags         = {CUDA, cuVS CAGRA, ANN Search, Vector Search, PyTorch},
+  oneliner     = {Embedded traffic flows with a CNN, retrieved only nearby candidates with GPU vector search, then re-scored them: 14.56× faster at 200K flows and more accurate.},
+  tags         = {CNN Embedding, ANN Search, cuVS CAGRA, CUDA, Candidate Retrieval, PyTorch},
   project      = {/mle-en/instantcoffea/},
   preview      = {instantcoffea.png},
   mle_en       = {true}
