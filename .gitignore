@@ -19,3 +19,7 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# Job application tracker (private)
+_resume/applications.md
+_resume/company/
