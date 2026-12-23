@@ -48,7 +48,7 @@ Grad-TTS나 VITS2처럼 길이를 예측하는 Duration Predictor가 있는 모�
 
 ## 더 빠르고, 방어에도 강하다
 
-Grad-TTS, WaveGrad2, VoiceFlow, FastSpeech2, VITS2, F5-TTS의 6가지 구조를 LJSpeech, VCTK, LibriTTS로 직접 학습해 검증했습니다. DurMI는 기존 최고 성능 공격을 일관되게 앞섰고, 샘플당 속도는 SecMI보다 약 100배, PIA보다 약 50배 빨랐습니다. 기존 방법이 무작위 수준으로 떨어지는 파형 생성 모델(WaveGrad2)에서도 정확도를 유지했습니다.
+Grad-TTS, WaveGrad2, VoiceFlow, FastSpeech2, VITS2, E2-TTS, F5-TTS 7종을 LJSpeech, VCTK, LibriTTS로 직접 학습해 검증했습니다. DurMI는 기존 최고 성능 공격을 일관되게 앞섰고, 샘플당 속도는 SecMI보다 약 100배, PIA보다 약 50배 빨랐습니다. 기존 방법이 무작위 수준으로 떨어지는 파형 생성 모델(WaveGrad2)에서도 정확도를 유지했습니다.
 
 대표적인 방어 기법인 DP-SGD를 적용해도 AUC 98% 이상을 유지해, 지금의 방어만으로는 음성에 남은 길이의 흔적을 감출 수 없다는 점도 보였습니다. 이 연구는 PCT 국제특허(PCT/KR2025/018193)로 출원했습니다.
 
